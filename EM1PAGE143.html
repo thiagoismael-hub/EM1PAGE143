@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reported Speech - Answer Key</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f9; /* Light lavender background */
+            color: #333;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            overflow: hidden;
+        }
+        header {
+            background-color: #6a1b9a; /* Deep Purple */
+            color: white;
+            padding: 20px 30px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2em;
+        }
+        .section {
+            padding: 25px 30px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        .section:last-child {
+            border-bottom: none;
+        }
+        h2 {
+            font-size: 1.5em;
+            color: #6a1b9a; /* Deep Purple */
+            border-bottom: 2px solid #c2185b; /* Magenta */
+            padding-bottom: 5px;
+            margin-top: 0;
+            margin-bottom: 20px; /* Added margin below heading */
+        }
+        .question-block {
+            margin-bottom: 20px;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            background-color: #fafafa;
+        }
+        .question-title { /* Style for exercise titles like "1 Complete..." */
+            font-size: 1.1em;
+            font-weight: bold;
+            margin-bottom: 15px;
+            line-height: 1.4;
+        }
+        .question-text { /* For specific question text within a block */
+            font-size: 1.05em;
+            font-weight: 500;
+            line-height: 1.4;
+            margin-bottom: 10px;
+        }
+
+        /* === Answer Reveal Styles === */
+        .answer {
+            display: none; /* Hidden by default */
+            margin-top: 15px;
+            padding: 15px;
+            background-color: #fffde7; /* Light Yellow */
+            border: 1px solid #f9a825; /* Gold */
+            border-radius: 5px;
+            font-weight: 500;
+            line-height: 1.5;
+        }
+        .original-sentence, .dialogue-box {
+            font-size: 1.05em;
+            font-style: italic;
+            color: #555;
+            background-color: #f0f0f0;
+            padding: 12px 15px;
+            border-radius: 5px;
+            margin-bottom: 10px;
+            line-height: 1.5;
+        }
+         .dialogue-box {
+             font-style: normal;
+         }
+        .dialogue-box b {
+             color: #333;
+        }
+
+        /* === One-by-one Reveal Styles === */
+        .question-line {
+            font-size: 1.05em;
+            line-height: 1.9;
+            margin-bottom: 14px;
+        }
+        .gap {
+            font-weight: bold;
+            color: #555;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+            padding: 0 5px; /* Reduced padding for gaps */
+        }
+        .inline-answer {
+            display: none;
+            font-weight: bold;
+            color: #e65100; /* Dark Orange */
+            background-color: #fffde7; /* Light Yellow */
+            padding: 3px 6px;
+            border-radius: 4px;
+            margin-left: 5px;
+            border: 1px solid #f9a825; /* Gold */
+        }
+        .word-bank {
+            font-family: Arial, sans-serif;
+            background-color: #eee;
+            padding: 10px 15px;
+            border-radius: 5px;
+            margin: 15px 0;
+            line-height: 1.8;
+            font-size: 0.95em;
+            border: 1px solid #ddd;
+        }
+
+        /* === Button Styles === */
+        button {
+            background-color: #c2185b; /* Magenta */
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 0.9em;
+            font-weight: bold;
+            transition: background-color 0.2s;
+        }
+        button:hover {
+            background-color: #880e4f; /* Darker Magenta */
+        }
+        button.inline-btn {
+            padding: 4px 10px;
+            font-size: 0.8em;
+            margin-left: 2px; /* Adjusted margin */
+            margin-right: 2px;
+            font-weight: normal;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Reported Speech Exercises - Answer Key</h1>
+        </header>
+
+        <div class="section">
+            <div class="question-title">1 Complete the reported speech with the correct form of say, tell, or ask.</div>
+            <div class="question-block">
+                <div class="question-line">1 Did you <span class="gap">____</span> <button class="inline-btn" onclick="revealInline('q1_1', this)">Show</button><span id="q1_1" class="inline-answer">say</span> that you wanted a cheese sandwich?</div>
+                <div class="question-line">2 I <span class="gap">____</span> <button class="inline-btn" onclick="revealInline('q1_2', this)">Show</button><span id="q1_2" class="inline-answer">told</span> you the hotel didn't have a swimming pool.</div>
+                <div class="question-line">3 They <span class="gap">____</span> <button class="inline-btn" onclick="revealInline('q1_3', this)">Show</button><span id="q1_3" class="inline-answer">said</span> that they didn't want to see the movie because it started too late.</div>
+                <div class="question-line">4 He <span class="gap">____</span> <button class="inline-btn" onclick="revealInline('q1_4', this)">Show</button><span id="q1_4" class="inline-answer">asked</span> me what the time was because he didn't have a watch.</div>
+                <div class="question-line">5 Can I <span class="gap">____</span> <button class="inline-btn" onclick="revealInline('q1_5', this)">Show</button><span id="q1_5" class="inline-answer">ask</span> you where you bought that dress? It's beautiful.</div>
+                <div class="question-line">6 It wasn't easy to <span class="gap">____</span> <button class="inline-btn" onclick="revealInline('q1_6', this)">Show</button><span id="q1_6" class="inline-answer">tell</span> the audience that the show had been canceled.</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="question-title">2 Complete the reported speech sentences.</div>
+            <div class="question-block">
+                <div class="original-sentence">1 "I go there every Saturday." → She said that she <span class="gap">____</span> every Saturday.</div>
+                <button onclick="toggleAnswer('q2_1', this)">Show Answer</button>
+                <div class="answer" id="q2_1">She said that she <b>went there</b> every Saturday.</div>
+
+                <div class="original-sentence" style="margin-top: 20px;">2 "I didn't enjoy that meal at all." → He told me that he <span class="gap">____</span> the meal at all.</div>
+                <button onclick="toggleAnswer('q2_2', this)">Show Answer</button>
+                <div class="answer" id="q2_2">He told me that he <b>hadn't enjoyed</b> the meal at all.</div>
+
+                <div class="original-sentence" style="margin-top: 20px;">3 "They're starting at the new school in two weeks." → He said they <span class="gap">____</span> at the new school in two weeks.</div>
+                <button onclick="toggleAnswer('q2_3', this)">Show Answer</button>
+                <div class="answer" id="q2_3">He said they <b>were starting</b> at the new school in two weeks.</div>
+
+                <div class="original-sentence" style="margin-top: 20px;">4 "We'll find out the winner next week." → He said that they <span class="gap">____</span> the winner the following week.</div>
+                <button onclick="toggleAnswer('q2_4', this)">Show Answer</button>
+                <div class="answer" id="q2_4">He said that they <b>would find out</b> the winner the following week.</div>
+
+                <div class="original-sentence" style="margin-top: 20px;">5 "I can't see the whiteboard." → He told the teacher that he <span class="gap">____</span> the whiteboard.</div>
+                <button onclick="toggleAnswer('q2_5', this)">Show Answer</button>
+                <div class="answer" id="q2_5">He told the teacher that he <b>couldn't see</b> the whiteboard.</div>
+
+                <div class="original-sentence" style="margin-top: 20px;">6 "I visited the museum after I'd studied Egyptian history." → He told me he <span class="gap">____</span> the museum after he <span class="gap">____</span> Egyptian history.</div>
+                <button onclick="toggleAnswer('q2_6', this)">Show Answer</button>
+                <div class="answer" id="q2_6">He told me he <b>had visited</b> the museum after he <b>had studied</b> Egyptian history.</div>
+
+                <div class="original-sentence" style="margin-top: 20px;">7 "It's alright, everyone. I've found my phone." → She said that she <span class="gap">____</span> her phone.</div>
+                <button onclick="toggleAnswer('q2_7', this)">Show Answer</button>
+                <div class="answer" id="q2_7">She said that she <b>had found</b> her phone.</div>
+
+                <div class="original-sentence" style="margin-top: 20px;">8 "While you're here, you must visit the castle." → I told them that while they <span class="gap">____</span> there, they <span class="gap">____</span> the castle.</div>
+                <button onclick="toggleAnswer('q2_8', this)">Show Answer</button>
+                <div class="answer" id="q2_8">I told them that while they <b>were there</b>, they <b>had to visit</b> the castle.</div>
+            </div>
+        </div>
+
+        <div class="section">
+             <div class="question-title">3 Complete the second sentence so that it means the same as the first.</div>
+             <div class="question-block">
+                 <div class="original-sentence">1 "I've been in Antarctica with my team for six months." <br> She told the reporter that <span class="gap">____</span>.</div>
+                 <button onclick="toggleAnswer('q3_1', this)">Show Answer</button>
+                 <div class="answer" id="q3_1">She told the reporter that <b>she had been in Antarctica with her team for six months</b>.</div>
+
+                 <div class="original-sentence" style="margin-top: 20px;">2 "I'm studying small fish that live here." <br> She explained <span class="gap">____</span>.</div>
+                 <button onclick="toggleAnswer('q3_2', this)">Show Answer</button>
+                 <div class="answer" id="q3_2">She explained <b>(that) she was studying small fish that lived there</b>.</div>
+
+                 <div class="original-sentence" style="margin-top: 20px;">3 "I arrived last November, at the beginning of summer." <br> She said <span class="gap">____</span>.</div>
+                 <button onclick="toggleAnswer('q3_3', this)">Show Answer</button>
+                 <div class="answer" id="q3_3">She said <b>(that) she had arrived the previous November, at the beginning of summer</b>.</div>
+
+                 <div class="original-sentence" style="margin-top: 20px;">4 "The temperature is -25° today." <br> She told him that the temperature <span class="gap">____</span>.</div>
+                 <button onclick="toggleAnswer('q3_4', this)">Show Answer</button>
+                 <div class="answer" id="q3_4">She told him that the temperature <b>was -25° that day</b>.</div>
+
+                 <div class="original-sentence" style="margin-top: 20px;">5 "I don't want to leave this magical place." <br> She said that <span class="gap">____</span>.</div>
+                 <button onclick="toggleAnswer('q3_5', this)">Show Answer</button>
+                 <div class="answer" id="q3_5">She said that <b>she didn't want to leave that magical place</b>.</div>
+
+                 <div class="original-sentence" style="margin-top: 20px;">6 "But I can't stay. I must catch the plane to New Zealand tomorrow." <br> But she explained that <span class="gap">____</span>.</div>
+                 <button onclick="toggleAnswer('q3_6', this)">Show Answer</button>
+                 <div class="answer" id="q3_6">But she explained that <b>she couldn't stay. She had to catch the plane to New Zealand the next day</b>.</div>
+             </div>
+        </div>
+
+        <div class="section">
+             <div class="question-title">4 Report the questions. Use He asked her.</div>
+             <div class="question-block">
+                 <div class="original-sentence">1 "What kind of camera do you use for your videos?"</div>
+                 <button onclick="toggleAnswer('q4_1', this)">Show Answer</button>
+                 <div class="answer" id="q4_1">He asked her <b>what kind of camera she used for her videos</b>.</div>
+
+                 <div class="original-sentence" style="margin-top: 20px;">2 "How many videos have you posted on YouTube?"</div>
+                 <button onclick="toggleAnswer('q4_2', this)">Show Answer</button>
+                 <div class="answer" id="q4_2">He asked her <b>how many videos she had posted on YouTube</b>.</div>
+
+                 <div class="original-sentence" style="margin-top: 20px;">3 "Are you happy with the number of people who watch your videos?"</div>
+                 <button onclick="toggleAnswer('q4_3', this)">Show Answer</button>
+                 <div class="answer" id="q4_3">He asked her <b>if/whether she was happy with the number of people who watched her videos</b>.</div>
+
+                 <div class="original-sentence" style="margin-top: 20px;">4 "Do you post videos every day?"</div>
+                 <button onclick="toggleAnswer('q4_4', this)">Show Answer</button>
+                 <div class="answer" id="q4_4">He asked her <b>if/whether she posted videos every day</b>.</div>
+
+                 <div class="original-sentence" style="margin-top: 20px;">5 "Have you ever made a video that people didn't like?"</div>
+                 <button onclick="toggleAnswer('q4_5', this)">Show Answer</button>
+                 <div class="answer" id="q4_5">He asked her <b>if/whether she had ever made a video that people hadn't liked</b>.</div>
+
+                 <div class="original-sentence" style="margin-top: 20px;">6 "Will you ever stop posting on YouTube?"</div>
+                 <button onclick="toggleAnswer('q4_6', this)">Show Answer</button>
+                 <div class="answer" id="q4_6">He asked her <b>if/whether she would ever stop posting on YouTube</b>.</div>
+             </div>
+        </div>
+
+        <div class="section">
+            <div class="question-title">5 Complete the reported speech using these verbs in the correct form, and three more words.</div>
+             <div class="word-bank" style="font-family: Arial, sans-serif;">
+                add | admit | ask | claim | complain | explain | reply | tell
+            </div>
+            <div class="question-block">
+                 <div class="dialogue-box">
+                    <b>1 Jerry:</b> "Oh, no! This is terrible. We've run out of chocolate."<br>
+                    Jerry <span class="gap">____</span> <button class="inline-btn" onclick="revealInline('q5_1', this)">Show</button><span id="q5_1" class="inline-answer">complained that they had run</span> out of chocolate.
+                 </div>
+                 <div class="dialogue-box" style="margin-top: 15px;">
+                    <b>2 Jerry:</b> "Paulo, did you eat it?"<br>
+                    He <span class="gap">____</span> <button class="inline-btn" onclick="revealInline('q5_2', this)">Show</button><span id="q5_2" class="inline-answer">asked Paulo if he had</span> eaten it.
+                 </div>
+                 <div class="dialogue-box" style="margin-top: 15px;">
+                    <b>3 Paulo:</b> "No, it wasn't me."<br>
+                    Paulo <span class="gap">____</span> <button class="inline-btn" onclick="revealInline('q5_3', this)">Show</button><span id="q5_3" class="inline-answer">replied that it hadn't</span> been him.
+                 </div>
+                 <div class="dialogue-box" style="margin-top: 15px;">
+                    <b>4 Paulo:</b> "And anyway, I'm not eating chocolate right now."<br>
+                    He <span class="gap">____</span> <button class="inline-btn" onclick="revealInline('q5_4', this)">Show</button><span id="q5_4" class="inline-answer">added that he wasn't</span> eating chocolate at that time.
+                 </div>
+                 <div class="dialogue-box" style="margin-top: 15px;">
+                    <b>5 Paulo:</b> "You see, I'm on a diet."<br>
+                    He <span class="gap">____</span> <button class="inline-btn" onclick="revealInline('q5_5', this)">Show</button><span id="q5_5" class="inline-answer">explained that he was</span> on a diet.
+                 </div>
+                 <div class="dialogue-box" style="margin-top: 15px;">
+                    <b>6 Jerry:</b> "But I saw you eating chocolate this morning!"<br>
+                    Jerry <span class="gap">____</span> <button class="inline-btn" onclick="revealInline('q5_6', this)">Show</button><span id="q5_6" class="inline-answer">claimed he had seen</span> him eating chocolate that morning.
+                 </div>
+                 <div class="dialogue-box" style="margin-top: 15px;">
+                    <b>7 Paulo:</b> "OK, it was me. I ate it."<br>
+                    Finally, Paulo <span class="gap">____</span> <button class="inline-btn" onclick="revealInline('q5_7', this)">Show</button><span id="q5_7" class="inline-answer">admitted that he had</span> eaten it.
+                 </div>
+                 <div class="dialogue-box" style="margin-top: 15px;">
+                    <b>8 Jerry:</b> "Well, you need to buy some more next time you're at the store."<br>
+                    Jerry <span class="gap">____</span> <button class="inline-btn" onclick="revealInline('q5_8', this)">Show</button><span id="q5_8" class="inline-answer">told him to buy</span> some more.
+                 </div>
+            </div>
+        </div>
+
+        <div class="section">
+             <div class="question-title">6 Match the two parts of the sentences.</div>
+             <div class="question-block">
+                <div class="word-bank" style="font-family: Arial, sans-serif; font-size: 1em; line-height: 1.8; float: left; width: 45%; margin-right: 15px; column-count: 1;">
+                    1 The doctor recommends<br>
+                    2 He suggested<br>
+                    3 He's invited<br>
+                    4 I told<br>
+                    5 One student admitted<br>
+                    6 She asked me<br>
+                    7 She offered to<br>
+                    8 Thanks for reminding
+                </div>
+
+                <div style="width: 50%; float: left;">
+                    <div class="question-line">(&nbsp;<button class="inline-btn" onclick="revealInline('q6_a', this)">Show</button><span id="q6_a" class="inline-answer">7</span>&nbsp;) a give me a ride.</div>
+                    <div class="question-line">(&nbsp;<button class="inline-btn" onclick="revealInline('q6_b', this)">Show</button><span id="q6_b" class="inline-answer">8</span>&nbsp;) b me to buy Michaela a present.</div>
+                    <div class="question-line">(&nbsp;<button class="inline-btn" onclick="revealInline('q6_c', this)">Show</button><span id="q6_c" class="inline-answer">3</span>&nbsp;) c me to have dinner at his house.</div>
+                    <div class="question-line">(&nbsp;<button class="inline-btn" onclick="revealInline('q6_d', this)">Show</button><span id="q6_d" class="inline-answer">2</span>&nbsp;) d playing a game while we waited.</div>
+                    <div class="question-line">(&nbsp;<button class="inline-btn" onclick="revealInline('q6_e', this)">Show</button><span id="q6_e" class="inline-answer">1</span>&nbsp;) e staying in bed for a few days.</div>
+                    <div class="question-line">(&nbsp;<button class="inline-btn" onclick="revealInline('q6_f', this)">Show</button><span id="q6_f" class="inline-answer">6</span>&nbsp;) f to buy some bread when I went shopping.</div>
+                    <div class="question-line">(&nbsp;<button class="inline-btn" onclick="revealInline('q6_g', this)">Show</button><span id="q6_g" class="inline-answer">5</span>&nbsp;) g cheating on an exam.</div>
+                    <div class="question-line">(&nbsp;<button class="inline-btn" onclick="revealInline('q6_h', this)">Show</button><span id="q6_h" class="inline-answer">4</span>&nbsp;) h you to stay in the classroom while I was gone.</div>
+                </div>
+                <div style="clear: both;"></div> <button onclick="toggleAnswer('q6_answers', this)">Show Full Answers</button>
+                <div class="answer" id="q6_answers">
+                    1 - e (staying in bed for a few days.)<br>
+                    2 - d (playing a game while we waited.)<br>
+                    3 - c (me to have dinner at his house.)<br>
+                    4 - h (you to stay in the classroom while I was gone.)<br>
+                    5 - g (cheating on an exam.)<br>
+                    6 - f (to buy some bread when I went shopping.)<br>
+                    7 - a (give me a ride.)<br>
+                    8 - b (me to buy Michaela a present.)
+                </div>
+             </div>
+        </div>
+
+
+    </div>
+
+    <script>
+        // === For Multiple Choice or Block Answers ===
+        function toggleHighlight(listId, buttonElement) {
+            var list = document.getElementById(listId);
+            var isRevealed = list.classList.toggle('revealed');
+
+            if (isRevealed) {
+                buttonElement.textContent = 'Hide Answer';
+            } else {
+                buttonElement.textContent = 'Show Answer';
+            }
+        }
+
+        // === For Subjective/Block Answers ===
+        function toggleAnswer(answerId, buttonElement) {
+            var answerElement = document.getElementById(answerId);
+            var currentDisplay = window.getComputedStyle(answerElement).display;
+
+            if (currentDisplay === 'none') {
+                answerElement.style.display = 'block';
+                buttonElement.textContent = 'Hide Answer';
+            } else {
+                answerElement.style.display = 'none';
+                buttonElement.textContent = 'Show Answer';
+            }
+        }
+
+        // === For One-by-one Reveal ===
+        function revealInline(spanId, buttonElement) {
+            var answerSpan = document.getElementById(spanId);
+            answerSpan.style.display = 'inline'; // Show the answer
+            buttonElement.style.display = 'none'; // Hide the button
+
+            // This is for the matching questions
+            var parentDiv = buttonElement.parentNode;
+             if (parentDiv && (parentDiv.classList.contains('question-line') || parentDiv.classList.contains('dialogue-box'))) {
+                 // Replaces the placeholder parentheses/gaps and spaces
+                 parentDiv.innerHTML = parentDiv.innerHTML.replace('(&nbsp;', '(').replace('&nbsp;)', ')').replace('<span class="gap">____</span>','');
+             }
+        }
+    </script>
+
+</body>
+</html>
